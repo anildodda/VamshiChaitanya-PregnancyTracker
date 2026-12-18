@@ -89,12 +89,12 @@ label.ck{display:flex;gap:8px;align-items:center;padding:3px 0}
  <div class="card"><h2>🌬️ Calm breathing</h2><div class="bw"><div class="bc" id="bc">Ready</div></div><div style="text-align:center"><button class="btn pri" id="bgo">Start</button></div><p class="note">Breathe in for 4 seconds, out for 6. Stop if you feel dizzy.</p></div>
  <div class="card"><h2>💬 Today's bonding idea</h2><p id="bond"></p><p class="note">Around the second half of pregnancy, babies can hear sounds, so talking or singing is a lovely routine.</p></div>
 </section>
-<p class="note">Due date is Jan 19, 2027. Week numbers count from the last period date (Apr 8, 2026). This page is informational, not medical advice.</p>
+<p class="note">Due date is Jan 19, 2027. Week numbers count from the last period date (Apr 14, 2026). This page is informational, not medical advice.</p>
 </main>
 <script>
-const LMP=new Date(2026,3,8),DAY=864e5,DUE=286;
+const LMP=new Date(2026,3,14),DAY=864e5,DUE=280;
 const days=d=>Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-LMP)/DAY);
-const addD=n=>new Date(2026,3,8+n);
+const addD=n=>new Date(2026,3,14+n);
 const fmt=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
 const $=id=>document.getElementById(id);
 const store={g(k,f){try{const v=localStorage.getItem(k);return v===null?f:JSON.parse(v)}catch(e){return f}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
